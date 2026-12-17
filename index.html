@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="sem-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pães & Delícias Caruaru · Padaria, café e delicatessen desde 1992</title>
+<meta name="description" content="Padaria, café e delicatessen em Caruaru desde 1992. Pães de fabricação própria, café da manhã, almoço self-service, doces de vitrine e encomendas de Natal. Lojas no Centro e no Maurício de Nassau.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#e5671e">
+<meta property="og:title" content="Pães & Delícias Caruaru">
+<meta property="og:description" content="Padaria, café e delicatessen em Caruaru desde 1992. Centro e Maurício de Nassau.">
+<meta property="og:image" content="img/fachada-nassau-1600.webp">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" href="img/icone.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/fraunces-300-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/kalam-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fontes.css?v=2">
+<link rel="stylesheet" href="css/base.css?v=2">
+<link rel="stylesheet" href="css/site.css?v=2">
+<script>document.documentElement.classList.replace('sem-js','com-js');try{if(sessionStorage.getItem('pd_abriu'))document.documentElement.classList.add('ja-abriu')}catch(e){}</script>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- Abertura: o logo da casa se desenha uma vez por visita -->
+<div class="abertura" id="abertura" aria-hidden="true">
+  <div class="abertura__palco">
+    <svg class="marca marca--grande" viewBox="0 0 320 300" data-marca></svg>
+    <p class="abertura__linha mao">sabor de felicidade</p>
+  </div>
+  <button class="abertura__pular" type="button" tabindex="-1">Pular</button>
+</div>
+
+<header class="topo" id="topo">
+  <div class="topo__dentro wrap">
+    <a class="topo__marca" href="#inicio" aria-label="Pães & Delícias, voltar ao início">
+      <svg class="marca marca--mini" viewBox="0 0 320 300" data-marca aria-hidden="true"></svg>
+      <span class="topo__nome"><span class="mao">pães &amp; delícias</span><small>Caruaru · desde 1992</small></span>
+    </a>
+    <nav class="topo__nav" aria-label="Seções">
+      <a class="link" href="#dia">O dia</a>
+      <a class="link" href="#cardapio">Cardápio</a>
+      <a class="link" href="#vitrine">Vitrine</a>
+      <a class="link" href="#natal">Natal</a>
+      <a class="link" href="#lojas">Lojas</a>
+    </nav>
+    <button class="topo__pedido" type="button" data-abrir-pedido aria-label="Abrir seu pedido">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7h12l-1 13H7L6 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 9V6a3 3 0 0 1 6 0v3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <span>Pedido</span><b data-contador>0</b>
+    </button>
+    <button class="topo__menu" type="button" aria-expanded="false" aria-controls="menu-cel" aria-label="Abrir menu"><span></span><span></span></button>
+  </div>
+  <div class="menu-cel" id="menu-cel" hidden>
+    <a href="#dia">O dia na Pães</a>
+    <a href="#cardapio">Cardápio</a>
+    <a href="#vitrine">Vitrine</a>
+    <a href="#natal">Natal</a>
+    <a href="#historia">Desde 1992</a>
+    <a href="#lojas">Lojas e horários</a>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <!-- 1. Início -->
+  <section class="inicio" id="inicio" aria-labelledby="titulo-inicio">
+    <div class="inicio__grade wrap">
+      <div class="inicio__texto">
+        <p class="olho" data-entra>Caruaru · desde 1992</p>
+        <h1 id="titulo-inicio" class="inicio__titulo" data-linhas>
+          <span class="l"><span>A padaria que</span></span>
+          <span class="l"><span>acorda <em class="mao">Caruaru</em></span></span>
+          <span class="l"><span>desde 1992.</span></span>
+        </h1>
+        <p class="inicio__sub" data-entra>Pão de fabricação própria, café da manhã, almoço self-service e a vitrine de doces. Duas casas: na Rua da Matriz, no Centro, e no Maurício de Nassau.</p>
+        <div class="inicio__acoes" data-entra>
+          <a class="btn" href="#cardapio">Ver o cardápio
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a class="btn btn--linha" href="https://wa.me/5581999340408?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20P%C3%A3es%20%26%20Del%C3%ADcias." target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+        </div>
+        <dl class="inicio__notas" data-entra>
+          <div><dt>4,7</dt><dd>no Google, loja do Nassau</dd></div>
+          <div><dt>2.436</dt><dd>avaliações da loja do Centro</dd></div>
+          <div><dt>7h</dt><dd>porta aberta todo dia</dd></div>
+        </dl>
+      </div>
+      <div class="inicio__visual">
+        <div class="forno" data-forno>
+          <picture class="forno__foto">
+            <img src="img/croissant-sanduiche-1600.webp" srcset="img/croissant-sanduiche-800.webp 800w, img/croissant-sanduiche-1600.webp 1200w" sizes="(min-width: 900px) 40vw, 90vw" alt="Croissant recheado com parma, tomate e folhas, com suco vermelho, numa mesa do salão do Nassau" width="1200" height="1600" fetchpriority="high">
+          </picture>
+        </div>
+        <div class="inicio__selo" aria-hidden="true">
+          <svg viewBox="0 0 200 200"><defs><path id="circ" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/></defs><text><textPath href="#circ">pão quentinho · café passado · desde 1992 · </textPath></text></svg>
+          <span class="mao">7h</span>
+        </div>
+        <div class="inicio__mini foto">
+          <img src="img/cappuccino-coracao-800.webp" alt="Cappuccino com desenho de coração em canela e biscoitinho" width="800" height="1067" loading="eager">
+        </div>
+      </div>
+    </div>
+    <a class="inicio__descer" href="#dia" aria-label="Descer para o dia na Pães"><span></span></a>
+  </section>
+
+  <!-- 2. O dia: das 7h às 22h -->
+  <section class="dia" id="dia" aria-labelledby="titulo-dia">
+    <div class="dia__palco">
+      <div class="dia__ceu" aria-hidden="true"></div>
+      <div class="dia__grade wrap">
+        <div class="dia__lado">
+          <p class="olho">Das 7h às 22h</p>
+          <h2 id="titulo-dia">Um dia inteiro<br>de mesa posta.</h2>
+          <div class="relogio" aria-hidden="true">
+            <svg viewBox="0 0 200 200">
+              <circle cx="100" cy="100" r="92" class="relogio__aro"/>
+              <g class="relogio__marcas"></g>
+              <line x1="100" y1="100" x2="100" y2="46" class="relogio__ponteiro relogio__ponteiro--h"/>
+              <line x1="100" y1="100" x2="100" y2="24" class="relogio__ponteiro relogio__ponteiro--m"/>
+              <circle cx="100" cy="100" r="5" class="relogio__centro"/>
+            </svg>
+            <div class="relogio__hora"><span data-hora>7h</span></div>
+          </div>
+        </div>
+        <ol class="dia__capitulos">
+          <li class="cap" data-cap="0" data-hora="7h">
+            <div class="cap__foto foto"><img src="img/toast-parma-1600.webp" srcset="img/toast-parma-800.webp 800w, img/toast-parma-1600.webp 1600w" sizes="(min-width: 900px) 46vw, 90vw" alt="Toast com ovos mexidos de capoeira, presunto de parma e pão campanha" width="1600" height="901" loading="lazy"></div>
+            <div class="cap__texto">
+              <p class="cap__hora mao">7h · café da manhã</p>
+              <h3>Ovos de capoeira, pão campanha e o primeiro café.</h3>
+              <p>Buffet por quilo, toasts como o Italy e o Florença, tapioca de charque com requeijão e o Cappuccino da Pães. Todos os ovos da casa vêm de galinhas criadas sem gaiola.</p>
+            </div>
+          </li>
+          <li class="cap" data-cap="1" data-hora="11h30">
+            <div class="cap__foto foto"><img src="img/salada-1600.webp" srcset="img/salada-800.webp 800w, img/salada-1600.webp 900w" sizes="(min-width: 900px) 46vw, 90vw" alt="Prato de salada com frango grelhado servido no salão do Nassau" width="900" height="1600" loading="lazy"></div>
+            <div class="cap__texto">
+              <p class="cap__hora mao">11h30 · almoço</p>
+              <h3>Self-service com tempero de casa, no meio da cidade.</h3>
+              <p>Almoço por quilo e pratos executivos nas duas lojas. Clientes do Centro falam do tempero; quem trabalha no Nassau usa as mesas para reunião.</p>
+            </div>
+          </li>
+          <li class="cap" data-cap="2" data-hora="15h">
+            <div class="cap__foto foto"><img src="img/croissant-chocolate-1600.webp" srcset="img/croissant-chocolate-800.webp 800w, img/croissant-chocolate-1600.webp 1532w" sizes="(min-width: 900px) 46vw, 90vw" alt="Croissant tostado no prato ao lado de uma xícara de chocolate quente" width="1532" height="2048" loading="lazy"></div>
+            <div class="cap__texto">
+              <p class="cap__hora mao">15h · café da tarde</p>
+              <h3>Croissant folhado, chocolate quente e a vitrine aberta.</h3>
+              <p>Croissants recheados de camarão, parma e brie ou carne de sol. Tortas inteiras e em fatia. O hambúrguer em pão brioche entra a partir das 15h.</p>
+            </div>
+          </li>
+          <li class="cap" data-cap="3" data-hora="19h">
+            <div class="cap__foto foto"><img src="img/salao-nassau-1600.webp" srcset="img/salao-nassau-800.webp 800w, img/salao-nassau-1600.webp 1152w" sizes="(min-width: 900px) 46vw, 90vw" alt="Salão do Nassau com parede verde, plantas altas e janelas do chão ao teto" width="1152" height="2048" loading="lazy"></div>
+            <div class="cap__texto">
+              <p class="cap__hora mao">19h · noite no Nassau</p>
+              <h3>Pizza, coquetel de morango e porta aberta até as 22h.</h3>
+              <p>O Centro fecha às 19h. No Maurício de Nassau a noite segue com pizza, sopas e drinks, com estacionamento do outro lado da rua.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Cardápio -->
+  <section class="cardapio" id="cardapio" aria-labelledby="titulo-cardapio">
+    <div class="wrap cardapio__topo">
+      <div>
+        <p class="olho">Cardápio da casa</p>
+        <h2 id="titulo-cardapio">Escolha à mesa,<br>peça pelo WhatsApp.</h2>
+      </div>
+      <p class="cardapio__nota">Toque no <b>+</b> para montar o pedido. Os preços são do cardápio impresso da loja do Nassau e podem mudar; a vitrine do dia é confirmada pela loja no WhatsApp.</p>
+    </div>
+    <div class="menu3d wrap" data-menu3d>
+      <div class="menu3d__folha menu3d__folha--esq" data-folha="esq">
+        <div class="menu3d__capa" aria-hidden="true">
+          <svg class="marca marca--capa" viewBox="0 0 320 300" data-marca></svg>
+          <p class="mao">sabor de felicidade</p>
+        </div>
+        <div class="menu3d__conteudo">
+          <p class="menu3d__rotulo mao">o que vai ser?</p>
+          <div class="abas" role="tablist" aria-label="Categorias do cardápio" data-abas></div>
+          <figure class="menu3d__polaroid" aria-hidden="true"><img data-polaroid src="img/cappuccino-folha-800.webp" alt="" width="800" height="1067"></figure>
+        </div>
+      </div>
+      <div class="menu3d__folha menu3d__folha--meio">
+        <div class="menu3d__conteudo" data-painel aria-live="polite"></div>
+      </div>
+      <div class="menu3d__folha menu3d__folha--dir" data-folha="dir">
+        <div class="menu3d__verso" aria-hidden="true"></div>
+        <div class="menu3d__conteudo" data-painel2></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Vitrine -->
+  <section class="vitrine" id="vitrine" aria-labelledby="titulo-vitrine">
+    <div class="vitrine__palco">
+      <div class="wrap vitrine__cabeca">
+        <p class="olho">A vitrine</p>
+        <h2 id="titulo-vitrine">Feito aqui, <span class="mao">fatia por fatia.</span></h2>
+      </div>
+      <div class="vitrine__trilho" data-trilho>
+        <figure class="vit vit--alta foto"><img src="img/tortas-vitrine-1600.webp" srcset="img/tortas-vitrine-800.webp 800w, img/tortas-vitrine-1600.webp 1536w" sizes="(min-width: 900px) 30vw, 70vw" alt="Vitrine com fatias de torta ópera, torta dos anjos e bolos de chocolate" width="1536" height="2048" loading="lazy"><figcaption class="vit__etiqueta"><b>Ópera</b> sem adição de glúten</figcaption></figure>
+        <figure class="vit vit--larga foto"><img src="img/eclair-vitrine-1600.webp" srcset="img/eclair-vitrine-800.webp 800w, img/eclair-vitrine-1600.webp 1600w" sizes="(min-width: 900px) 44vw, 85vw" alt="Bandejas de éclairs de chocolate e tartaletes de morango na vitrine refrigerada" width="1600" height="900" loading="lazy"><figcaption class="vit__etiqueta"><b>Éclair</b> au chocolate</figcaption></figure>
+        <figure class="vit vit--alta foto"><img src="img/tartalette-1600.webp" srcset="img/tartalette-800.webp 800w, img/tartalette-1600.webp 1536w" sizes="(min-width: 900px) 30vw, 70vw" alt="Tartalette com morangos frescos inteiros e castanhas na borda" width="1536" height="2048" loading="lazy"><figcaption class="vit__etiqueta"><b>Tartalette</b> de morango</figcaption></figure>
+        <figure class="vit vit--alta foto"><img src="img/bolos-inteiros-1600.webp" srcset="img/bolos-inteiros-800.webp 800w, img/bolos-inteiros-1600.webp 1536w" sizes="(min-width: 900px) 30vw, 70vw" alt="Bolos inteiros na vitrine: brigadeiro, morango com chantilly e chocolate" width="1536" height="2048" loading="lazy"><figcaption class="vit__etiqueta"><b>Tortas</b> inteiras para festa</figcaption></figure>
+        <figure class="vit vit--alta foto"><img src="img/bolo-fatia-1600.webp" srcset="img/bolo-fatia-800.webp 800w, img/bolo-fatia-1600.webp 1536w" sizes="(min-width: 900px) 30vw, 70vw" alt="Fatia de bolo de chocolate em camadas num prato verde" width="1536" height="2048" loading="lazy"><figcaption class="vit__etiqueta"><b>70% Callebaut</b> com ganache amargo</figcaption></figure>
+        <figure class="vit vit--alta foto"><img src="img/bolo-chocolate-1600.webp" srcset="img/bolo-chocolate-800.webp 800w, img/bolo-chocolate-1600.webp 1080w" sizes="(min-width: 900px) 30vw, 70vw" alt="Bolo de chocolate com brigadeiros por cima, cortado ao meio" width="1080" height="1920" loading="lazy"><figcaption class="vit__etiqueta"><b>Bolo</b> de brigadeiro</figcaption></figure>
+        <div class="vit vit--fim">
+          <p class="mao">Tem mais na vitrine do que cabe aqui.</p>
+          <a class="btn btn--claro" href="#cardapio" data-ir-aba="doces">Ver doces e preços</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Natal -->
+  <section class="natal" id="natal" aria-labelledby="titulo-natal">
+    <div class="natal__luzes" aria-hidden="true" data-luzes></div>
+    <div class="wrap natal__grade">
+      <div class="natal__cabeca">
+        <p class="olho olho--claro">Natal 2026 · tempo de partilhar</p>
+        <h2 id="titulo-natal">A ceia sai do nosso forno.</h2>
+        <p class="natal__sub">O cardápio especial de Natal está aberto para encomendas. Escolha os pratos, diga a loja e o dia de retirar, e a equipe confirma valores e prazos pelo WhatsApp.</p>
+        <a class="btn" href="https://wa.me/5581999340408?text=Ol%C3%A1!%20Quero%20encomendar%20do%20card%C3%A1pio%20de%20Natal." target="_blank" rel="noopener" data-natal-wa>Encomendar a ceia</a>
+      </div>
+      <ul class="natal__lista" data-natal>
+        <li><button type="button" aria-pressed="false" data-prato="Panetone artesanal"><span class="natal__nome">Panetone artesanal</span><span class="natal__desc">Massa muito amanteigada, macia, com aroma de fermentação longa.</span></button></li>
+        <li><button type="button" aria-pressed="false" data-prato="Tender à Califórnia"><span class="natal__nome">Tender à Califórnia</span><span class="natal__desc">A carne marcante com o frescor das frutas: o clássico da ceia.</span></button></li>
+        <li><button type="button" aria-pressed="false" data-prato="Lombo suíno ao vinho do Porto"><span class="natal__nome">Lombo ao vinho do Porto</span><span class="natal__desc">Molho com profundidade e leve dulçor.</span></button></li>
+        <li><button type="button" aria-pressed="false" data-prato="Salmão ao molho de maracujá e mel"><span class="natal__nome">Salmão, maracujá e mel</span><span class="natal__desc">Acidez e dulçor equilibrados, sem esconder o peixe.</span></button></li>
+        <li><button type="button" aria-pressed="false" data-prato="Torta salgada de frango"><span class="natal__nome">Torta salgada de frango</span><span class="natal__desc">Massa amanteigada e recheio cremoso, pronta para servir.</span></button></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 6. História -->
+  <section class="historia" id="historia" aria-labelledby="titulo-historia">
+    <div class="historia__palco">
+      <div class="historia__ano" aria-hidden="true" data-ano>
+        <span style="--img:url(../img/praca-matriz-1600.webp)">1992</span>
+      </div>
+      <div class="wrap historia__grade">
+        <div class="historia__texto">
+          <p class="olho">Rua da Matriz, Centro</p>
+          <h2 id="titulo-historia">A primeira fornada saiu em setembro de 1992.</h2>
+          <p>No mesmo endereço de hoje, na Praça Deputado Henrique Pinto, que a cidade chama de Rua da Matriz. Começou com o pãozinho de todas as manhãs; vieram os frios, os bolos, o self-service e a cafeteria. Na calçada, a estátua de Nelson Barbalho, cronista de Caruaru, lê sentada em frente à porta.</p>
+          <ul class="historia__marcos">
+            <li><b>1992</b><span>primeira fornada na Rua da Matriz</span></li>
+            <li><b>2016</b><span>3º lugar nacional no prêmio Top Baker, da Revista Padaria 2000</span></li>
+            <li><b>Hoje</b><span>duas casas, Centro e Maurício de Nassau</span></li>
+          </ul>
+        </div>
+        <div class="historia__fotos">
+          <div class="foto historia__f1"><img src="img/praca-matriz-1600.webp" srcset="img/praca-matriz-800.webp 800w, img/praca-matriz-1600.webp 1600w" sizes="(min-width: 900px) 34vw, 90vw" alt="Praça em frente à loja do Centro à noite, com a estátua de Nelson Barbalho sentada num banco" width="1600" height="1200" loading="lazy"></div>
+          <div class="foto historia__f2"><img src="img/vitrine-poema-800.webp" alt="Vidro da loja do Centro com versos de A Morte do Vaqueiro, de Nelson Barbalho, e o salão ao fundo" width="800" height="1067" loading="lazy"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Avaliações -->
+  <section class="vozes" id="vozes" aria-labelledby="titulo-vozes">
+    <div class="wrap">
+      <div class="vozes__topo">
+        <p class="olho">Avaliações no Google</p>
+        <h2 id="titulo-vozes" class="sr">O que os clientes dizem</h2>
+        <blockquote class="vozes__grande" data-destaque>
+          <p>Amo até o cheirinho do pão quentinho, além do bom atendimento e organização!</p>
+          <footer>Wedna Costa · loja do Centro</footer>
+        </blockquote>
+      </div>
+      <div class="vozes__nums">
+        <div><b data-conta="4.6" data-casas="1">4,6</b><span>Centro · 2.436 avaliações</span></div>
+        <div><b data-conta="4.7" data-casas="1">4,7</b><span>Nassau · 422 avaliações</span></div>
+      </div>
+      <ul class="vozes__lista">
+        <li><p>“Ótimo café da manhã, preço acessível, super higiênico, tudo limpinho.”</p><span>Dayanna Carvalho · Centro</span></li>
+        <li><p>“Pedi tapioca de charque com requeijão e tapioca de carne de sol com requeijão. Ambiente limpo e bom para uma reunião.”</p><span>Igor Noleto · Nassau</span></li>
+        <li><p>“Em junho, destaque para as pamonhas e canjicas, e os bolos de café e de milho cremoso.”</p><span>Evando Pereira Dias · Centro</span></li>
+        <li><p>“Eu gosto muito, me sinto em casa! Vou pelo menos três vezes na semana.”</p><span>Hérica Silva · Nassau</span></li>
+        <li><p>“Excelente almoço, e ainda lembrei da minha infância em Caruaru, há 50 anos, na rua da Matriz.”</p><span>José Tadeu · Centro</span></li>
+        <li><p>“Pedi o jantar de Ano Novo na Pães. Simplesmente sensacional!”</p><span>Anne Guimarães · Nassau</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 8. Lojas -->
+  <section class="lojas" id="lojas" aria-labelledby="titulo-lojas">
+    <div class="wrap">
+      <p class="olho">Lojas e horários</p>
+      <h2 id="titulo-lojas">Duas casas, <span class="mao">o mesmo forno.</span></h2>
+      <div class="lojas__grade">
+        <article class="loja">
+          <div class="loja__foto foto foto--hover"><img src="img/salao-centro-1600.webp" srcset="img/salao-centro-800.webp 800w, img/salao-centro-1600.webp 1536w" sizes="(min-width: 900px) 40vw, 90vw" alt="Salão da loja do Centro com mesas, cadeiras de madeira e balcão ao fundo" width="1536" height="2048" loading="lazy"></div>
+          <div class="loja__texto">
+            <h3>Centro</h3>
+            <p class="loja__end">Praça Deputado Henrique Pinto, a Rua da Matriz · Nossa Senhora das Dores</p>
+            <dl class="loja__horas">
+              <div><dt>Segunda a sábado</dt><dd>7h às 19h</dd></div>
+              <div><dt>Domingo</dt><dd>fechado</dd></div>
+            </dl>
+            <p class="loja__extra">Padaria, café da manhã, almoço self-service e café da tarde.</p>
+            <div class="loja__acoes">
+              <a class="btn btn--verde" href="https://goo.gl/maps/5fPMpAe5gWH1wevv5" target="_blank" rel="noopener">Como chegar ao Centro</a>
+            </div>
+          </div>
+        </article>
+        <article class="loja">
+          <div class="loja__foto foto foto--hover"><img src="img/fachada-nassau-1600.webp" srcset="img/fachada-nassau-800.webp 800w, img/fachada-nassau-1600.webp 1536w" sizes="(min-width: 900px) 40vw, 90vw" alt="Fachada laranja da loja do Maurício de Nassau com o logo da Pães & Delícias em relevo" width="1536" height="2048" loading="lazy"></div>
+          <div class="loja__texto">
+            <h3>Maurício de Nassau</h3>
+            <p class="loja__end">Avenida Marcionilo Francisco da Silva · Maurício de Nassau</p>
+            <dl class="loja__horas">
+              <div><dt>Todos os dias</dt><dd>7h às 22h</dd></div>
+              <div><dt>Estacionamento</dt><dd>do outro lado da rua</dd></div>
+            </dl>
+            <p class="loja__extra">Café, almoço, cafeteria à la carte, pizza à noite e kits de festa.</p>
+            <div class="loja__acoes">
+              <a class="btn btn--verde" href="https://goo.gl/maps/rj2czaA8BUg7CVk29" target="_blank" rel="noopener">Como chegar ao Nassau</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <p class="rodape__frase mao" data-frase>sabor de felicidade</p>
+    <div class="rodape__grade">
+      <div>
+        <svg class="marca marca--rodape" viewBox="0 0 320 300" data-marca aria-hidden="true"></svg>
+      </div>
+      <div>
+        <h3>Pedidos e encomendas</h3>
+        <a class="link" href="https://wa.me/5581999340408" target="_blank" rel="noopener">WhatsApp da casa</a>
+        <a class="link" href="https://www.instagram.com/paesedeliciascaruaru/" target="_blank" rel="noopener">Instagram @paesedeliciascaruaru</a>
+        <a class="link" href="https://www.facebook.com/paesedeliciascaruaru" target="_blank" rel="noopener">Facebook</a>
+      </div>
+      <div>
+        <h3>Navegar</h3>
+        <a class="link" href="#cardapio">Cardápio</a>
+        <a class="link" href="#natal">Natal</a>
+        <a class="link" href="#lojas">Lojas e horários</a>
+      </div>
+    </div>
+    <p class="rodape__credito">Pães &amp; Delícias · Caruaru, Pernambuco · Fotos de clientes publicadas no Google Maps, a trocar pelas fotos oficiais da casa · Site de demonstração.</p>
+  </div>
+</footer>
+
+<!-- Barra do celular -->
+<div class="barra-cel" aria-label="Atalhos">
+  <a href="#cardapio">Cardápio</a>
+  <button type="button" data-abrir-pedido>Pedido <b data-contador>0</b></button>
+</div>
+
+<!-- Pedido -->
+<div class="pedido" id="pedido" hidden>
+  <div class="pedido__fundo" data-fechar-pedido></div>
+  <aside class="pedido__painel" role="dialog" aria-modal="true" aria-labelledby="titulo-pedido">
+    <header class="pedido__cabeca">
+      <h2 id="titulo-pedido">Seu pedido</h2>
+      <button type="button" class="pedido__fechar" data-fechar-pedido aria-label="Fechar pedido">×</button>
+    </header>
+    <div class="pedido__itens" data-itens></div>
+    <p class="pedido__vazio" data-vazio>Ainda vazio. Toque no + ao lado de um item do cardápio.</p>
+    <form class="pedido__form" data-form novalidate>
+      <label>Seu nome<input name="nome" autocomplete="name" required></label>
+      <fieldset>
+        <legend>Retirar em</legend>
+        <label class="opcao"><input type="radio" name="loja" value="Centro" checked><span>Centro</span></label>
+        <label class="opcao"><input type="radio" name="loja" value="Maurício de Nassau"><span>Nassau</span></label>
+      </fieldset>
+      <label>Observação <small>(opcional)</small><textarea name="obs" rows="2" placeholder="Horário de retirada, sem cebola..."></textarea></label>
+      <p class="pedido__erro" data-erro role="alert"></p>
+      <div class="pedido__total"><span>Total estimado</span><b data-total>R$ 0,00</b></div>
+      <button class="btn pedido__enviar" type="submit">Enviar pelo WhatsApp</button>
+      <p class="pedido__aviso">A loja confirma disponibilidade e valor final pelo WhatsApp.</p>
+    </form>
+  </aside>
+</div>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script type="module" src="js/site.js?v=2"></script>
+</body>
+</html>
